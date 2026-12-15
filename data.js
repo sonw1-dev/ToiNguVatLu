@@ -11,9 +11,7 @@ const SUBJECTS = [
     durationMinutes: 60,
     questions: [
       // --- Dán 182 câu Vật Lý của bạn vào đây ---
-
-      // Mình để sẵn vài câu mẫu chuẩn MathJax để bạn đối chiếu:
-     {q:"Chọn phát biểu ĐÚNG:", a:["Vecto vận tốc biểu thị sự chuyển động của hệ quy chiếu.","Vecto vận tốc là đạo hàm của quãng đường mà chất điểm đi được.","Vecto vận tốc có phương tiếp tuyến với quỹ đạo và chiều là chiều chuyển động.","Không có câu nào đúng."], c:2},
+  {q:"Chọn phát biểu ĐÚNG:", a:["Vecto vận tốc biểu thị sự chuyển động của hệ quy chiếu.","Vecto vận tốc là đạo hàm của quãng đường mà chất điểm đi được.","Vecto vận tốc có phương tiếp tuyến với quỹ đạo và chiều là chiều chuyển động.","Không có câu nào đúng."], c:2},
   {q:"Chọn phát biểu ĐÚNG:", a:["Vecto gia tốc biểu thị sự thay đổi nhanh chậm của chuyển động.","Vecto gia tốc biểu thị sự thay đổi về phương chiều và cả độ lớn của vecto vận tốc.","Vecto gia tốc là đạo hàm của độ lớn vận tốc nhân với vecto đơn vị tiếp tuyến với quỹ đạo.","Vecto gia tốc là đạo hàm của độ lớn vận tốc nhân với vecto đơn vị pháp tuyến với quỹ."], c:1},
   {q:"Vecto gia tốc tiếp tuyến:", a:["Biểu thị sự thay đổi hướng của chuyển động và luôn hướng về bề lõm của quỹ đạo.","Có chiều theo chiều vận tốc và độ lớn bằng đạo hàm độ lớn vận tốc.","Biểu thị sự thay đổi về độ lớn của vận tốc và có chiều phụ thuộc vào sự thay đổi nhanh chậm của vecto vận tốc.","Không có câu nào đúng."], c:2},
   {q:"Vecto gia tốc pháp tuyến:", a:["Biểu thị sự thay đổi hướng của chuyển động và luôn hướng về bề lõm của quỹ đạo.","Có chiều theo chiều vận tốc và độ lớn bằng đạo hàm độ lớn vận tốc.","Biểu thị sự thay đổi về độ lớn của vận tốc và có chiều phụ thuộc vào sự thay đổi nhanh chậm của vecto vận tốc.","Không có câu nào đúng."], c:0},
