@@ -8,7 +8,7 @@ const SUBJECTS = [
     name: "Vật Lý",
     icon: "⚡",
     description: "Cơ học, Nhiệt học, Điện học (182 câu)",
-    durationMinutes: 60,
+    durationMinutes: 360,
     questions: [
       // --- Dán 182 câu Vật Lý của bạn vào đây ---
   {q:"Chọn phát biểu ĐÚNG:", a:["Vecto vận tốc biểu thị sự chuyển động của hệ quy chiếu.","Vecto vận tốc là đạo hàm của quãng đường mà chất điểm đi được.","Vecto vận tốc có phương tiếp tuyến với quỹ đạo và chiều là chiều chuyển động.","Không có câu nào đúng."], c:2},
@@ -196,14 +196,14 @@ const SUBJECTS = [
     ]
   },
   {
-    id: "hoahoc",
-    name: "Hóa Học (Mẫu)",
-    icon: "🧪",
-    description: "Đề minh họa 2 câu để thử thêm môn mới",
-    durationMinutes: 15,
+    id: "monhoc2",
+    name: "tui đang cập nhật thêm",
+    icon: "môn học ",
+    description: "shut your bitch ass up",
+    durationMinutes: 36,
     questions: [
-      {q:"Công thức hóa học của nước là gì?", a:["$H_2O$","$CO_2$","$O_2$","$NaCl$"], c:0},
-      {q:"pH của dung dịch trung tính ở $25^\\circ C$ là:", a:["5","7","9","14"], c:1}
+      {q:"Nguyễn Hữu Sơn có chất không", a:["CÓ","OK","Yes","Oách xà lách"], c:0},
+      {q:"Địt cụ mày", a:["huhu","huhu","huhu","huhu"], c:1}
     ]
   }
 ];
